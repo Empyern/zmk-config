@@ -41,10 +41,10 @@
         default_layer {
             display-name = "DEF";
             bindings = <
-&kp B             &kp L        &kp D           &kp W           &kp Z        &kp SINGLE_QUOTE  &kp F  &kp O                &kp U             &kp J
-&kp N             &kp R        &kp T           &kp S           &kp G        &kp Y             &kp H  &kp A                &kp E             &kp I
-&ht LEFT_SHIFT Q  &ht LCTRL X  &ht LEFT_GUI M  &ht LEFT_ALT C  &kp V        &kp K             &kp P  &ht RIGHT_GUI COMMA  &ht RCTRL PERIOD  &ht RIGHT_SHIFT FSLH
-                                               &mo 2           &kp SPACE    &mo 1             &mo 3
+&kp A             &kp B        &kp C           &kp D           &kp E        &kp F             &kp G        &kp H                &kp I             &kp J
+&kp K             &kp L        &kp M           &kp N           &kp O        &kp P             &kp Q        &kp R                &kp ES            &kp T
+&kp U             &kp V        &kp W           &kp X           &kp Y        &kp Z             &kp NUMBER_1 &kp NUMBER_2         &kp NUMBER_3      &NUMBER_4  
+                                               &kp NUMBER_5    &kp NUMBER_6    &kp NUMBER_7             &kp NUMBER_8
             >;
         };
 
