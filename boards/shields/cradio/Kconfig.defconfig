@@ -9,9 +9,11 @@ config ZMK_SPLIT_ROLE_CENTRAL
    
 endif 
 
-IF SHIELD_CRADIO_RIGHT
-    config ZMK_SPLIT
-        default y
+if SHIELD_CRADIO_RIGHT
+
+config ZMK_SPLIT
+    default y
+
 endif
 
 if ZMK_SPLIT_ROLE_CENTRAL
