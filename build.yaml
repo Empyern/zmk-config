@@ -9,6 +9,7 @@ include:
     artifact-name: raii_right
   - board: nice_nano//zmk
     shield: cradio_dongle dongle_display
+    artifact-name: raii_dongle
   - board: nice_nano//zmk
     shield: settings_reset
     artifact-name: setting_reset
